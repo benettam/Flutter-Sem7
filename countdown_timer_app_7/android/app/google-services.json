@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "430001612907",
+    "project_id": "countdown-timer-app-7",
+    "storage_bucket": "countdown-timer-app-7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:430001612907:android:b4e7ff6d52da7e5a3aa92e",
+        "android_client_info": {
+          "package_name": "com.example.countdown_timer_app_7"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD08CgWtRMs2UtOf5Tfm66AaoHgqsMhCTE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
